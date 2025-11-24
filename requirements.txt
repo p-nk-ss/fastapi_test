@@ -1,0 +1,13 @@
+pytest
+fastapi[standard]
+email-validator
+python-dotenv
+requests
+pydantic
+uvicorn
+
+fastapi-pagination
+
+sqlalchemy
+psycopg2-binary
+sqlmodel
